@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "dgSpecHash": "NiVMQSx15w8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\user1\\Desktop\\תשפו\\פרקטיקוד\\פרקטיקוד1\\פרקטיקוד1\\fib.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user1\\.nuget\\packages\\system.commandline\\2.0.0-beta4.22272.1\\system.commandline.2.0.0-beta4.22272.1.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "fib depends on System.CommandLine (>= 2.0.0-beta4.22272) but System.CommandLine 2.0.0-beta4.22272 was not found. An approximate best match of System.CommandLine 2.0.0-beta4.22272.1 was resolved.",
+      "libraryId": "System.CommandLine",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}
